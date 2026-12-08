@@ -3,7 +3,7 @@
  * Handles paths with or without leading slashes, external URLs, and data URLs.
  * 
  * @param {string} path - e.g. '/hero.png' or 'ADITYA LOGO2.png'
- * @returns {string} - e.g. '/chess-men/hero.png'
+ * @returns {string} - e.g. '/jntuk-centralzone/hero.png'
  */
 export const getAssetUrl = (path) => {
     if (!path) return '';
